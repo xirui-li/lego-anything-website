@@ -2,7 +2,7 @@
 
 Project website for **LEGO-Anything: Coding Agents for 3D Scene Reconstruction**.
 
-Website: <https://xirui-li.github.io/lego-anything-website/>
+Website: <https://coding-agent-for-3d.com/>
 
 Paper: <https://arxiv.org/abs/2609.36380>
 
